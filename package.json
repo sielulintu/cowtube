@@ -1,7 +1,7 @@
 {
-  "name": "faketube",
+  "name": "CowTube",
   "version": "0.0.1",
-  "description": "Project FakeTUBE",
+  "description": "A Beginners YT Clone",
   "keywords": [
     "yt",
     "clone"
