@@ -7,7 +7,7 @@ class User {
     this.videos = [];
   }
   createVideo(name, length, description) {
-    const vid = new Video(name, length, description, this.channel);
+    const vid = new Video(name, length, description, this);
     this.videos.push(vid);
   }
 
