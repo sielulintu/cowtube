@@ -1,7 +1,6 @@
 //OOP programming based on real life objects
 //Objects= user, video and their interacitons
 const chalk = require("chalk");
-const Video = require("./video");
 const User = require("./user");
 // #CREATIONS
 const selma = new User("selma", "selma@gmail.com", "Cooking Vids");
@@ -31,7 +30,7 @@ function printVideos(usr) {
 
 function printVideo(video) {
   console.log(
-    ` *${chalk.blue(video.name)} which is about "${chalk.gray(video.description)}" is ${chalk.yellow(video.length)} minutes and has ${chalk.red(video.likeCount)} likes`,
+    ` *${chalk.blue(video.name)} which is about "${chalk.gray(video.description)}" is ${chalk.yellow(video.durationMinutes)} minutes and has ${chalk.red(video.likeCount)} likes`,
   );
 }
 console.log("VIDEOS =");
