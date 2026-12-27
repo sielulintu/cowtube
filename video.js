@@ -4,6 +4,7 @@ class Video {
     this.description = description;
     this.length = length;
     this.likeCount = 0;
+    this.likers = [];
     this.comments = [];
     this.owner = owner;
     //File Location
