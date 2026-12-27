@@ -1,1 +1,2 @@
-Fullstack: NodeJS, VueJS, MongoDB, Docker and even Git learning project. A YouTube ReImagination/Clone 
+# CowTube : Organic Videos For the Grassfed!
+![art by me](docs/images/endres.png)
