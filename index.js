@@ -5,13 +5,23 @@ const Video = require("./video");
 const User = require("./user");
 // #CREATIONS
 const selma = new User("selma", "selma@gmail.com", "Cooking Vids");
+const ayse = new User("ayse", "ayse@gmail.com", "HUGE ADVENTURES!");
 selma.createVideo("Menemen Tarifi", 60, "Sogansiz menemen nasil yapilir ogren");
 selma.createVideo("Yaprak Sarma", 80, "Sarmanin incelikleri ...");
 selma.videos[1].addLike(selma, "like");
 selma.videos[1].addLike(selma, "like");
 selma.videos[1].addLike(selma, "like");
 selma.videos[1].addLike(selma, "like");
+selma.videos[0].addComment(
+  ayse,
+  "Low Effort Trash Content, Too Boring to Watch ewww",
+);
+selma.videos[0].addLike(ayse, "dislike");
+selma.videos[0].addLike(ayse, "dislike");
+selma.videos[0].addLike(ayse, "dislike");
+selma.videos[0].addLike(ayse, "dislike");
 selma.videos[1].addComment(selma, "Sarma dedigin ince olur dostimm");
+selma.videos[0].addComment(selma, "This Dish, One of my favorites, yummyy:)))");
 
 console.log(selma);
 // #VIDEO
@@ -34,11 +44,11 @@ function printComment(comment) {
 function printCommentVideo(vid) {
   if (vid.comments.length === 1) {
     console.log(
-      ` -${chalk.blue(vid.name)}, has  ${chalk.yellow(vid.comments.length)} comment :`,
+      ` -${chalk.blue(vid.name)} (${chalk.red(vid.likeCount)}), has  ${chalk.yellow(vid.comments.length)} comment :`,
     );
   } else if (vid.comments.length > 1) {
     console.log(
-      ` -${chalk.blue(vid.name)}, has  ${chalk.yellow(vid.comments.length)} comments :`,
+      ` -${chalk.blue(vid.name)},likes:,${chalk.red(vid.likeCount)}, has  ${chalk.yellow(vid.comments.length)} comments :`,
     );
   }
   vid.comments.forEach(printComment);
