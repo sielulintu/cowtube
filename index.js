@@ -33,8 +33,15 @@ function printVideo(video) {
     ` *${chalk.blue(video.name)} which is about "${chalk.gray(video.description)}" is ${chalk.yellow(video.durationMinutes)} minutes and has ${chalk.red(video.likeCount)} likes`,
   );
 }
+
 console.log("VIDEOS =");
 printVideos(selma);
+//#SEARCH (Not Working lol)
+function videoSearch(user, title) {
+  const found = user.videos.filter((video) => video.name === title);
+  console.log(found);
+}
+videoSearch(selma, "Menemen");
 // #COMMENT
 function printComment(comment) {
   console.log(` ${chalk.green(comment.user.name)}`, "=>", comment.text);
