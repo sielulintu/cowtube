@@ -1,4 +1,5 @@
 class Video {
+  static all = [];
   constructor(name, durationMinutes, description, owner) {
     this.name = name;
     this.description = description;
@@ -7,6 +8,7 @@ class Video {
     this.likers = [];
     this.comments = [];
     this.owner = owner;
+    Video.all.push(this);
     //File Location
   }
   addComment(user, text) {
