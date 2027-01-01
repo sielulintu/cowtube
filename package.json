@@ -1,7 +1,7 @@
 {
-  "name": "faketube",
+  "name": "CowTube",
   "version": "0.0.1",
-  "description": "Project FakeTUBE",
+  "description": "A Beginners YT Clone",
   "keywords": [
     "yt",
     "clone"
@@ -9,7 +9,8 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
   },
   "dependencies": {
     "chalk": "^4.1.2"
