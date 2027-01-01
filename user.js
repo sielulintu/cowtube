@@ -1,6 +1,5 @@
 const Video = require("./video");
 class User {
-  static all = [];
   constructor(name, email, description) {
     this.name = name;
     this.email = email;
@@ -8,7 +7,6 @@ class User {
     this.videos = [];
     this.like = [];
     this.comments = [];
-    User.all.push(this);
   }
   createVideo(name, length, description) {
     const vid = new Video(name, length, description, this);

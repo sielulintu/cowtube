@@ -2,7 +2,6 @@
 //Objects= user, video and their interacitons
 const chalk = require("chalk");
 const User = require("./user");
-const Video = require("./video");
 // #CREATIONS
 const selma = new User("selma", "selma@gmail.com", "Cooking Vids");
 const ayse = new User("ayse", "ayse@gmail.com", "HUGE ADVENTURES!");
@@ -37,19 +36,12 @@ function printVideo(video) {
 
 console.log("VIDEOS =");
 printVideos(selma);
-//#SEARCH
-console.log("Search Results:");
-function videoSearch(title) {
-  const found = Video.all.filter((video) =>
-    video.name.toLowerCase().includes(title.toLowerCase()),
-  );
-  const search = title;
-  found.forEach((video) =>
-    console.log(`${chalk.yellow(title)} => ${chalk.blue(video.name)}`),
-  );
+//#SEARCH (Not Working lol)
+function videoSearch(user, title) {
+  const found = user.videos.filter((video) => video.name === title);
+  console.log(found);
 }
-videoSearch("Menemen");
-videoSearch("Yaprak");
+videoSearch(selma, "Menemen");
 // #COMMENT
 function printComment(comment) {
   console.log(` ${chalk.green(comment.user.name)}`, "=>", comment.text);
