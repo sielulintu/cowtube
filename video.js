@@ -1,8 +1,8 @@
 class Video {
-  constructor(name, durationMinutes, description, owner) {
+  constructor(name, length, description, owner) {
     this.name = name;
     this.description = description;
-    this.durationMinutes = durationMinutes;
+    this.length = length;
     this.likeCount = 0;
     this.likers = [];
     this.comments = [];
