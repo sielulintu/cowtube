@@ -34,7 +34,6 @@ function printVideo(video) {
     ` *${chalk.blue(video.name)} which is about "${chalk.gray(video.description)}" is ${chalk.yellow(video.durationMinutes)} minutes and has ${chalk.red(video.likeCount)} likes`,
   );
 }
-
 console.log("VIDEOS =");
 printVideos(selma);
 //#SEARCH
@@ -43,7 +42,6 @@ function videoSearch(title) {
   const found = Video.all.filter((video) =>
     video.name.toLowerCase().includes(title.toLowerCase()),
   );
-  const search = title;
   found.forEach((video) =>
     console.log(`${chalk.yellow(title)} => ${chalk.blue(video.name)}`),
   );
