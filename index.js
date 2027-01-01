@@ -7,11 +7,11 @@ const User = require("./user");
 const selma = new User("selma", "selma@gmail.com", "Cooking Vids");
 selma.createVideo("Menemen Tarifi", 60, "Sogansiz menemen nasil yapilir ogren");
 selma.createVideo("Yaprak Sarma", 80, "Sarmanin incelikleri ...");
-selma.videos[1].addLike(selma, "like");
-selma.videos[1].addLike(selma, "like");
-selma.videos[1].addLike(selma, "like");
-selma.videos[1].addLike(selma, "like");
-selma.videos[1].addComment(selma, "Sarma dedigin ince olur dostimm");
+selma.likeVideo(selma.videos[0], "like");
+selma.likeVideo(selma.videos[0], "like");
+selma.likeVideo(selma.videos[0], "like");
+selma.likeVideo(selma.videos[0], "like");
+selma.commentVideo(selma.videos[1], "Sarma dedigin ince olur dostimm");
 
 console.log(selma);
 // #VIDEO
@@ -28,7 +28,7 @@ console.log("VIDEOS =");
 printVideos(selma);
 // #COMMENT
 function printComment(comment) {
-  console.log(` ${chalk.green(comment.user.name)}`, "=>", comment.text);
+  console.log(` ${chalk.green(comment.author.name)}`, "=>", comment.comment);
 }
 
 function printCommentVideo(vid) {
