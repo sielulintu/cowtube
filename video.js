@@ -1,11 +1,10 @@
 class Video {
-  constructor(name, length, description, owner) {
+  constructor(name, length, description, channel) {
     this.name = name;
     this.description = description;
     this.length = length;
     this.likeCount = 0;
     this.comments = [];
-    this.owner = owner;
     //File Location
   }
 }
