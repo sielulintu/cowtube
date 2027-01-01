@@ -19,7 +19,7 @@ class User {
     }
   }
   commentVideo(video, comment) {
-    video.comments.push({ comment, author: this });
+    video.comments.push(comment);
   }
 }
 module.exports = User;

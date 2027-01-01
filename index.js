@@ -25,7 +25,7 @@ console.log("VIDEOS =");
 printVideos(selma);
 // #COMMENT
 function printComment(comment) {
-  console.log(` ${chalk.green(comment.author.name)}`, "=>", comment.comment);
+  console.log(comment);
 }
 
 function printCommentVideo(vid) {
