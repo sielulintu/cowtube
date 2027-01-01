@@ -8,9 +8,6 @@ const selma = new User("selma", "selma@gmail.com", "Cooking Vids");
 selma.createVideo("Menemen Tarifi", 60, "Sogansiz menemen nasil yapilir ogren");
 selma.createVideo("Yaprak Sarma", 80, "Sarmanin incelikleri ...");
 selma.likeVideo(selma.videos[0], "like");
-selma.likeVideo(selma.videos[0], "like");
-selma.likeVideo(selma.videos[0], "like");
-selma.likeVideo(selma.videos[0], "like");
 selma.commentVideo(selma.videos[1], "Sarma dedigin ince olur dostimm");
 
 console.log(selma);
