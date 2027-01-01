@@ -54,7 +54,7 @@ function printCommentVideo(vid) {
     );
   } else if (vid.comments.length > 1) {
     console.log(
-      ` -${chalk.blue(vid.name)} (${chalk.red(vid.likeCount)}), has  ${chalk.yellow(vid.comments.length)} comments :`,
+      ` -${chalk.blue(vid.name)},likes:,${chalk.red(vid.likeCount)}, has  ${chalk.yellow(vid.comments.length)} comments :`,
     );
   }
   vid.comments.forEach(printComment);
